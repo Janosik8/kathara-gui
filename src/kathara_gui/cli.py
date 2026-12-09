@@ -206,6 +206,6 @@ def main(argv: list[str] | None = None) -> int:
     # Ctrl+C from the Windows console can still arrive this late, during
     # interpreter shutdown, where nothing catches it and Python prints
     # "Exception ignored in atexit callback … KeyboardInterrupt" after
-    # "stopped" — found in the user's transcript of test step 0.
+    # "stopped" — found during the Windows test run, step 0.
     signal.signal(signal.SIGINT, signal.SIG_IGN)
     return 0

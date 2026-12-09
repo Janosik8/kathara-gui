@@ -94,7 +94,7 @@ def test_a_failing_check_at_exit_still_stops_cleanly(
 def test_a_ctrl_c_arriving_after_exit_is_ignored(monkeypatch: pytest.MonkeyPatch) -> None:
     """The duplicated Windows Ctrl+C can land during interpreter shutdown.
 
-    Found in the user's transcript: "Kathara GUI stopped.", then "Exception
+    Found during the Windows test run: "Kathara GUI stopped.", then "Exception
     ignored in atexit callback … KeyboardInterrupt". The last thing main()
     does is stop listening for it. Recorded rather than applied, so the test
     process itself keeps responding to Ctrl+C.
