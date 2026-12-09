@@ -74,8 +74,8 @@ Status: ✅ done · 🔨 partial · ⬜ not started · ✖ dropped by decision (
 F30 in `PLAN.md`. FR-43–FR-45 came from test steps 3E.1 and 3E.2 on 2026-10-25; see
 F32–F34.*
 
-*FR-09 and FR-10 are from the 2 September meeting. FR-09 was called "kluczowe w dydaktyce
-sieciowej". FR-10 is a whole second object type on the canvas — roughly a week — and is
+*FR-09 and FR-10 are from the 2 September meeting, where interface labelling was judged
+important for teaching. FR-10 is a whole second object type on the canvas — roughly a week — and is
 `SHOULD` for that reason.* *Built on 2026-10-29 (F49): rectangles, ellipses and clouds,
 named, behind the devices, moved and resized independently of them as the supervisor
 asked, and kept in `lab.conf` as `# kgui:zone` comments.*
@@ -313,7 +313,7 @@ Recorded so the boundary is defensible rather than accidental.
 | Excluded | Reason |
 |---|---|
 | Real-time collaboration (Capability 7) | Supervisor judged the original scope too large; deferred to a master's thesis. Architectural seam retained (NFR-13). |
-| AI assistant, intent-based generation | Same. Called *"an addition, outline for a master's thesis"*. |
+| AI assistant, intent-based generation | Same. Judged an addition, and an outline for a master's thesis. |
 | Training or fine-tuning a language model | Never in scope. |
 | Cloud/SaaS execution | The runtime is the user's local Docker daemon by design. |
 | Mobile interface | Topology editing is a desktop task. |
