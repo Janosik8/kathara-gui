@@ -9,11 +9,11 @@ this list is not in the project — that is the point of having it. Status is up
 lands; priority is only changed deliberately.
 
 > **A note on the references in this file.** Identifiers of the form `D11` and
-> `F60`, and mentions of `PLAN.md` and `bugs/`, point into the project's
-> development record: a decision log, sixty-three findings and the reported
-> defects. That record is kept privately, because it quotes meetings. The
-> requirements below stand on their own; the references are there so the
-> history is traceable by the author, not because the reader needs them.
+> `F60` point into the development record, `docs/PLAN.md`, which carries the
+> phase plan, fourteen decisions and sixty-three findings. Mentions of `bugs/`
+> point at the reported defects, which are not published. The requirements
+> below stand on their own; the references are there so the history is
+> traceable.
 
 
 ## Sources
