@@ -8,8 +8,9 @@ chapter on development under ill-defined requirements.
 > behaved differently from what was expected, with what was measured and what
 > changed because of it — a list of reported defects, and the manual test
 > procedure. Those stay with the private repository, so references below to
-> `bugs/` files and to `docs/TEST-PROCEDURE-WINDOWS.md` point at material that
-> is not published here. The decisions stand on their own.
+> `bugs/` files, to `docs/TEST-PROCEDURE-WINDOWS.md` and to
+> `docs/CONFORMANCE.md` point at material that is not published here. The
+> decisions stand on their own.
 
 ## 4. Phases
 
@@ -41,6 +42,7 @@ SHOULD and COULD features listed under each phase, Phase 7, and the thesis text 
 Windows run. ACC-09 closed the same day: `docs/CONFORMANCE.md`. No MUST is outstanding.
 The procedure, grown to 139 steps with the features built since, was completed on
 2026-11-01: 137 passed, the other 2 are *not built* (D11), and no defect was reported.
+Three steps added since were run by 2026-11-05 and passed, so it stands at 140 of 142.
 
 ---
 
