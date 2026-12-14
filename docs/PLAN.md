@@ -29,12 +29,14 @@ click, and pulls running configuration back out of live containers.
 
 > Engineering thesis, Teleinformatics, AGH University — Jan Ogiegło
 
-> **What is not published with this file.** The record refers to three documents
-> kept with the private repository: `bugs/` — the reported defects and the
-> requests that became requirements — `docs/TEST-PROCEDURE-WINDOWS.md`, the
-> manual test procedure, and `docs/CONFORMANCE.md`, the EN 301 549 conformance
-> table. References to them below point at material that is not here. Everything
-> else the record describes is in this repository.
+> **What is not published with this file.** One document the record refers to is
+> kept with the private repository: `bugs/`, the reported defects and the
+> requests that became requirements. References to it below point at material
+> that is not here. The test procedure and the conformance table, which this
+> note used to name as well, are published alongside this file as
+> [`docs/TEST-PROCEDURE-WINDOWS.md`](TEST-PROCEDURE-WINDOWS.md) and
+> [`docs/CONFORMANCE.md`](CONFORMANCE.md); the thesis cites them directly.
+> Everything else the record describes is in this repository.
 
 
 ### Prior art, and the gap
